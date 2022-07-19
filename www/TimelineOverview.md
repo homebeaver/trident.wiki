@@ -1,7 +1,7 @@
 ## Timeline overview
 
 **Timeline** is the most important concept in Trident. Here is a simple example that illustrates the basic timeline terms:
-
+ 
 ```java
 import org.pushingpixels.trident.Timeline;
 
@@ -37,6 +37,7 @@ public class HelloWorld {
 * Lines 17-20 make sure that the application waits long enough for the timeline to finish playing
 
 Here is the output of this application:
+
 ```
 0.0 -> 0.0
 0.0 -> 0.436
