@@ -4,30 +4,30 @@ The goal of this project is to provide a powerful and extensible animation libra
 
 ### Trident basic concepts
 
-* [[Hello world|www/TimelineOverview.md]]
-* [[Interpolating fields|www/TimelineInterpolatingFields.md]]
-* [[Timeline life cycle|www/TimelineLifecycle.md]]
-* [[Duration fraction and timeline position|www/TimelineAdditionalConfiguration.md]]
+* [[Hello world|www/TimelineOverview]]
+* [[Interpolating fields|www/TimelineInterpolatingFields]]
+* [[Timeline life cycle|www/TimelineLifecycle]]
+* [[Duration fraction and timeline position|www/TimelineAdditionalConfiguration]]
 
 ### Supporting Java UI toolkits
 
-* [[Special utilities for UI toolkits|www/UIToolkitSupport.md]]
-* [[Simple Swing example|www/SimpleSwingExample.md]]
-* [[More complex Swing example|www/ParallelSwingTimelines.md]]
+* [[Special utilities for UI toolkits|www/UIToolkitSupport]]
+* [[Simple Swing example|www/SimpleSwingExample]]
+* [[More complex Swing example|www/ParallelSwingTimelines]]
 
 ### Timeline scenarios
 
-* [[Timeline scenario introduction|www/TimelineScenarioIntroduction.md]]
-* [[Timeline scenario Swing example|www/SimpleTimelineScenario.md]]
+* [[Timeline scenario introduction|www/TimelineScenarioIntroduction]]
+* [[Timeline scenario Swing example|www/SimpleTimelineScenario]]
 
 ### Key frames
 
-* [[Key frames overview|www/KeyFrameOverview.md]]
-* [[Key frames SWT example|www/KeyFrameExample.md]]
+* [[Key frames overview|www/KeyFrameOverview]]
+* [[Key frames SWT example|www/KeyFrameExample]]
 
 ### Extending the core behavior
 
-* [[Extension points|www/ExtensionPoints.md]]
-* [[Custom pulse source|www/CustomPulseSource.md]]
-* [[Custom property interpolators|www/CustomPropertyInterpolators.md]]
-* [[Supporting additional Java-based UI toolkits|www/CustomUIToolkitHandlers.md]]
+* [[Extension points|www/ExtensionPoints]]
+* [[Custom pulse source|www/CustomPulseSource]]
+* [[Custom property interpolators|www/CustomPropertyInterpolators]]
+* [[Supporting additional Java-based UI toolkits|www/CustomUIToolkitHandlers]]
