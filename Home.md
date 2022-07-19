@@ -4,30 +4,30 @@ The goal of this project is to provide a powerful and extensible animation libra
 
 ### Trident basic concepts
 
-* [[Hello world|www/TimelineOverview]]
-* [[Interpolating fields|www/TimelineInterpolatingFields]]
-* [[Timeline life cycle|www/TimelineLifecycle]]
-* [[Duration fraction and timeline position|www/TimelineAdditionalConfiguration]]
+* [Hello world](www/TimelineOverview.md)
+* [Interpolating fields](www/TimelineInterpolatingFields.md)
+* [Timeline life cycle](www/TimelineLifecycle.md)
+* [Duration fraction and timeline position](www/TimelineAdditionalConfiguration.md)
 
 ### Supporting Java UI toolkits
 
-* [[Special utilities for UI toolkits|www/UIToolkitSupport]]
-* [[Simple Swing example|www/SimpleSwingExample]]
-* [[More complex Swing example|www/ParallelSwingTimelines]]
+* [Special utilities for UI toolkits](www/UIToolkitSupport.md)
+* [Simple Swing example](www/SimpleSwingExample.md)
+* [More complex Swing example](www/ParallelSwingTimelines.md)
 
 ### Timeline scenarios
 
-* [[Timeline scenario introduction|www/TimelineScenarioIntroduction]]
-* [[Timeline scenario Swing example|www/SimpleTimelineScenario]]
+* [Timeline scenario introduction](www/TimelineScenarioIntroduction.md)
+* [Timeline scenario Swing example](www/SimpleTimelineScenario.md)
 
 ### Key frames
 
-* [[Key frames overview|www/KeyFrameOverview]]
-* [[Key frames SWT example|www/KeyFrameExample]]
+* [Key frames overview](www/KeyFrameOverview.md)
+* [Key frames SWT example](www/KeyFrameExample.md)
 
 ### Extending the core behavior
 
-* [[Extension points|www/ExtensionPoints]]
-* [[Custom pulse source|www/CustomPulseSource]]
-* [[Custom property interpolators|www/CustomPropertyInterpolators]]
-* [[Supporting additional Java-based UI toolkits|www/CustomUIToolkitHandlers]]
+* [Extension points](www/ExtensionPoints.md)
+* [Custom pulse source](www/CustomPulseSource.md)
+* [Custom property interpolators](www/CustomPropertyInterpolators.md)
+* [Supporting additional Java-based UI toolkits](www/CustomUIToolkitHandlers.md)
