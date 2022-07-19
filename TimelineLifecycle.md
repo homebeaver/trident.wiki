@@ -3,8 +3,8 @@
 A timeline goes through different **timeline states**. The `Timeline.TimelineState` enum lists all possible timeline states, with the basic ones being:
 
 * **Idle** for timelines that are not playing. A timeline is idle when it's been created but not played, or after it has finished playing
-* **Playing forward** for timelines that [interpolate](TimelineInterpolatingFields.md) fields from start value to end value.
-* **Playing reverse** for timelines that [interpolate](TimelineInterpolatingFields.md) fields from end value to start value.
+* **Playing forward** for timelines that [[interpolate|TimelineInterpolatingFields]] fields from start value to end value.
+* **Playing reverse** for timelines that [[interpolate|TimelineInterpolatingFields]] fields from end value to start value.
 * **Done** for timelines that have finished playing. A done timeline becomes idle after notifying all listeners (see below).
 
 ### Playing timelines
@@ -91,4 +91,4 @@ Simple application scenarios create timelines, configure them with fields to int
 * `TimelineCallback.onTimelineStateChanged()` - this is called whenever the **timeline state** is changed. For example, calling `Timeline.suspend()` will notify all the registered listeners that the timeline has changed its state from **playing** to **suspended**.
 * `TimelineCallback.onTimelinePulse()` - this is called on every **timeline pulse**.
 
-The second method can be used by applications that do not wish to add public setters for all the fields that participate in the timelines. Instead of using the `Timeline.addPropertyToInterpolate()` to [interpolate the fields](TimelineInterpolatingFields.md) via public setters, a timeline callback that interpolates the fields directly in the `onTimelinePulse()` can be used.
+The second method can be used by applications that do not wish to add public setters for all the fields that participate in the timelines. Instead of using the `Timeline.addPropertyToInterpolate()` to [[interpolate the fields|TimelineInterpolatingFields]] via public setters, a timeline callback that interpolates the fields directly in the `onTimelinePulse()` can be used.

@@ -1,6 +1,6 @@
 ## Simple Swing timeline scenario
 
-The following example shows a Swing application with a simple [timeline scenario](TimelineScenarioIntroduction.md) that launches five parallel timelines. It shows the code behind [this video](http://vimeo.com/3401957), where every volley is a separate timeline, and all currently playing volleys are part of the same timeline scenario.
+The following example shows a Swing application with a simple [[timeline scenario|TimelineScenarioIntroduction]] that launches five parallel timelines. It shows the code behind [this video](http://vimeo.com/3401957), where every volley is a separate timeline, and all currently playing volleys are part of the same timeline scenario.
 
 In the code, there are three "hierarchy" levels of fireworks:
 * The entire fireworks display - this is a timeline scenario that consists of five volley explosions.

@@ -2,7 +2,7 @@
 Smooth transitions and subdued animations are integral part of many modern graphical applications, and Trident comes with built-in support for Java based UI toolkits. The three UI specific requirements are addressed by the core Trident library:
 
 * Automatically respecting the threading rules of the UI toolkits
-* Providing [property interpolators](TimelineInterpolatingFields.md) for classes that represent graphical objects of the UI toolkits
+* Providing [[property interpolators|TimelineInterpolatingFields]] for classes that represent graphical objects of the UI toolkits
 * Repainting application windows that have continuous animations
 
 Out of the box, Trident supports [Swing](https://docs.oracle.com/javase/tutorial/uiswing/). In addition, Trident has a pluggable layer that allows interested applications and third part developers to support additional Java UI toolkits (such as [SWT](http://www.eclipse.org/swt/), [Pivot](http://incubator.apache.org/pivot/), [Qt Jambi](http://qtjambi.org/) and others).
@@ -19,7 +19,7 @@ The core Trident library provides a pluggable behavior to automatically detect a
 
 Each UI toolkit has its own set of classes that represent **visual objects** or **properties of graphical objects**. Classes such as `Color`, `Point` and `Rectangle` are specific to the UI toolkit. In Swing, these are found in the `java.awt` package, while in SWT they are located in the `org.eclipse.swt.graphics` package.
 
-Applications that wish to interpolate properties of these types require the matching [property interpolators](TimelineInterpolatingFields.md). The core Trident library provides built-in property interpolators for the AWT / Swing graphical classes.
+Applications that wish to interpolate properties of these types require the matching [[property interpolators|TimelineInterpolatingFields]]. The core Trident library provides built-in property interpolators for the AWT / Swing graphical classes.
 
 ### Updating the screen
 An update to a property of a graphical object should usually be reflected in the visual representation of that object on the screen. Simple operations - such as changing the foreground color of a UI control - automatically repaint the affected control. However, more complicated application animations affect multiple visual objects many times a second. Such scenarios require periodical update of the screen to reflect all the changes that happened in the application objects since the last repaint.

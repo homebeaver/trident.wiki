@@ -2,9 +2,9 @@
 **Timeline scenario** allows combining multiple timeline scenario actors in a parallel, sequential or custom order.
 
 There are three core types of timeline scenario actors:
-* [Timelines](TimelineOverview.md)
-* `TimelineRunnable` which is an extension of [Runnable](http://docs.oracle.com/javase/8/docs/api/java/lang/Runnable.html)
-* [Swing-specific](UIToolkitSupport.md) `TimelineSwingWorker` class which is an extension of [SwingWorker](http://docs.oracle.com/javase/8/docs/api/javax/swing/SwingWorker.html).
+* [[Timelines|TimelineOverview]]
+* `TimelineRunnable` which is an extension of [Runnable|http://docs.oracle.com/javase/8/docs/api/java/lang/Runnable.html)
+* [[Swing-specific|UIToolkitSupport]] `TimelineSwingWorker` class which is an extension of [SwingWorker](http://docs.oracle.com/javase/8/docs/api/javax/swing/SwingWorker.html).
 
 Additional types of timeline scenario actors can be added in the application code by implementing the `TimelineScenario.TimelineScenarioActor` interface.
 

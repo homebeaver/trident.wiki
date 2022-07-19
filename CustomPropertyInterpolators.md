@@ -1,6 +1,6 @@
 ## Property interpolators
 
-Trident supports interpolation of primitive values - such as integers, floats and point / color / rectangle classes of supported [UI toolkits](UIToolkitSupport.md). Application code that needs to interpolate fields of these types does not need to explicitly state how the field value is interpolated between the start / current and end value. For other field types the application code can either register custom property interpolators, or [explicitly state](TimelineInterpolatingFields.md) the property interpolator to be used for computing the field value.
+Trident supports interpolation of primitive values - such as integers, floats and point / color / rectangle classes of supported [[UI toolkits|UIToolkitSupport]]. Application code that needs to interpolate fields of these types does not need to explicitly state how the field value is interpolated between the start / current and end value. For other field types the application code can either register custom property interpolators, or [[explicitly state|TimelineInterpolatingFields]] the property interpolator to be used for computing the field value.
 
 For both cases the application code needs to provide one or more implementations of the `org.pushingpixels.trident.interpolator.PropertyInterpolator` interface. This interface has two methods.
 
@@ -44,7 +44,7 @@ public Set<PropertyInterpolator> getPropertyInterpolators()
 which returns a set of custom property interpolators. Custom property interpolators can be used in two ways:
 
 * The `Timeline.addPropertyToInterpolate(String, Object, Object)` API that will choose the property interpolator that matches the types of the ''from'' and ''to'' values
-* Use a [timeline property builder](TimelineInterpolatingFields.md) and the `TimelinePropertyBuilder.interpolatedWith()` API. The `Timeline.addPropertyToInterpolate(TimelinePropertyBuilder)` API will use the specified property interpolator
+* Use a [[timeline property builder|TimelineInterpolatingFields]] and the `TimelinePropertyBuilder.interpolatedWith()` API. The `Timeline.addPropertyToInterpolate(TimelinePropertyBuilder)` API will use the specified property interpolator
 
 ### Bringing it together
 

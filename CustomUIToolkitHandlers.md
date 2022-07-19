@@ -1,6 +1,6 @@
 ## UI toolkit handlers
 
-Graphical applications are a natural fit for animations, and Trident core has built-in support for Swing. [This support](UIToolkitSupport.md) covers threading rules, custom property interpolators and repaint timelines. Application code that needs to support additional Java-based UI toolkits should register a custom UI toolkit handler.
+Graphical applications are a natural fit for animations, and Trident core has built-in support for Swing. [[This support|UIToolkitSupport]] covers threading rules, custom property interpolators and repaint timelines. Application code that needs to support additional Java-based UI toolkits should register a custom UI toolkit handler.
 
 Most modern UI toolkits have threading rules that the applications must respect in order to prevent application freeze and visual artifacts. The threading rules for both Swing and SWT specify that the UI-related operations must be done on a special UI thread, and the methods in the `org.pushingpixels.trident.UIToolkitHandler` are used to determine the relevance of these threading rules. The `UIToolkitHandler` interface is illustrated by the following 'mock' support for SWT:
 
@@ -42,7 +42,7 @@ The `TridentConfig` class has the following APIs to work with UI toolkit handler
 
 The `UIToolkitHandler.isHandlerFor(Object)` is used to determine whether the main timeline object is a component / widget for the specific UI toolkit. At runtime, all fields registered with the `Timeline.addPropertyToInterpolate` methods will be changed on the UI thread using the `UIToolkitHandler.runOnUIThread` method.
 
-In the [simple Swing example](SimpleSwingExample.md) that interpolates the foreground color of a button on mouse rollover, the timeline is configured as
+In the [[simple Swing example|SimpleSwingExample]] that interpolates the foreground color of a button on mouse rollover, the timeline is configured as
 
 ```java
 	Timeline rolloverTimeline = new Timeline(button);
@@ -54,7 +54,7 @@ If you put a breakpoint in the `JComponent.setForeground(Color)` - which is call
 
 * When the timeline is created, all registered UI toolkit handlers are asked whether they are handlers for the specified object
 * The `org.pushingpixels.trident.swing.SwingToolkitHandler` registered in the core library returns `true` for the button object in its `isHandlerFor(Object)`
-* On every timeline pulse, a `Runnable` object is created internally. The `run()` method calls the setters for all registered fields - using the `PropertyInterpolator.interpolate` method of the matching [property interpolator](PropertyInterpolatorPlugin.md)
+* On every timeline pulse, a `Runnable` object is created internally. The `run()` method calls the setters for all registered fields - using the `PropertyInterpolator.interpolate` method of the matching [[property interpolator|PropertyInterpolatorPlugin]]
 * This `Runnable` is passed to the `UIToolkitHandler.runOnUIThread` method of the matching UI toolkit handler.
 
 And this is how `SwingToolkitHandler.runOnUIThread()` is implemented:
@@ -71,7 +71,7 @@ And this is how `SwingToolkitHandler.runOnUIThread()` is implemented:
 
 ### Running custom application code on UI thread
 
-The flow described above works for the fields registered with the `Timeline.addPropertyToInterpolate` methods. What about the custom [application callbacks](TimelineLifecycle.md) registered with the `Timeline.addCallback()`? If the callback methods need to respect the UI threading rules of the matching toolkit, the `TimelineCallback` implementation class needs to be tagged with the `org.pushingpixels.trident.callback.RunOnUIThread` annotation.
+The flow described above works for the fields registered with the `Timeline.addPropertyToInterpolate` methods. What about the custom [[application callbacks|TimelineLifecycle]] registered with the `Timeline.addCallback()`? If the callback methods need to respect the UI threading rules of the matching toolkit, the `TimelineCallback` implementation class needs to be tagged with the `org.pushingpixels.trident.callback.RunOnUIThread` annotation.
 
 Callback implementations marked with this annotation will have both `onTimelineStateChanged` and `onTimelinePulse` invoked on the UI thread, making it safe to query and change the UI. The `UIThreadTimelineCallbackAdapter` is a core adapter class that is marked with this annotation.
 
