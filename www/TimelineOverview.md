@@ -26,7 +26,7 @@ public class HelloWorld {
 	}
 }
 ```
-
+ 
 * Line 1 imports the `Timeline` class.
 * Line 3 starts the definition of the test class.
 * Line 4 defines a private float attribute of this class, and lines 6-9 specify a public setter for this attribute.

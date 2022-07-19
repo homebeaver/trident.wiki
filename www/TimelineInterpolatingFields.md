@@ -1,4 +1,5 @@
 ## Interpolating field values
+
 A timeline allows changing field values of the associated object. For example, in a fade-in animation the timeline will interpolate the value of `alpha` field from `0.0` to `1.0`. There are two steps involved in setting up such timeline.
 
 The first step is to create a `Timeline` instance passing the **main** object. The timeline is then configured to interpolate one or more fields of this main object. Let's see a simple example:
