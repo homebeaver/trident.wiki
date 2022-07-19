@@ -62,13 +62,13 @@ pulseCenters.setEase(new Spline(0.9f));
 pulseCenters.playLoop(RepeatBehavior.REVERSE);
 ```
 
-Line 1 creates a new timeline not associated with any object. Lines 2-7 use three property builders to interpolate the `opacity` field on three separate objects (`center1`, `center2`, `center3`) from `0.0` to `1.0`. Lines 8-10 configure the [timeline duration and ease](TimelineAdditionalConfiguration.md), and play it in a reverse loop.
+Line 1 creates a new timeline not associated with any object. Lines 2-7 use three property builders to interpolate the `opacity` field on three separate objects (`center1`, `center2`, `center3`) from `0.0` to `1.0`. Lines 8-10 configure the [[timeline duration and ease|TimelineAdditionalConfiguration]], and play it in a reverse loop.
 
 The following APIs are available on the `TimelinePropertyBuilder` class:
 * `from(startValue)` and `to(endValue)` specify the start and end field values for the interpolation.
 * `fromCurrent()` specifies that the field will be interpolated from its current value.
 * `on(object)` passes the object whose field will be interpolated. The example above uses this API to interpolate fields of three different objects in one timeline.
-* `goingThrough(key frames)` specifies the [key frames](KeyFrameOverview.md) to be used for multi-value interpolation sequence.
+* `goingThrough(key frames)` specifies the [[key frames|KeyFrameOverview]] to be used for multi-value interpolation sequence.
 * `interpolatedWith(property interpolator)` specifies the property interpolator (see below) for field types not supported by the core library.
 * `getWith(property getter)` specifies the method to use to get the field value.
 * `setWith(property setter)` specifies the method to use to set the field value.
@@ -85,7 +85,7 @@ this.scrollTimeline.setDuration(250);
 ```
 
 ### Custom property interpolators
-Trident supports interpolation of primitive values - such as integers, floats and point / color / rectangle classes of [supported UI toolkits](TimelineAdditionalConfiguration.md). Application code that needs to interpolate fields of these types does not need to explicitly state how the field value is interpolated between the start / current and end value. In order to use a custom property interpolator, configure your `TimelinePropertyBuilder` with the call to `interpolatedWith(PropertyInterpolator)` API. The `org.pushingpixels.trident.interpolator.PropertyInterpolator` interface is:
+Trident supports interpolation of primitive values - such as integers, floats and point / color / rectangle classes of [[supported UI toolkits|TimelineAdditionalConfiguration]]. Application code that needs to interpolate fields of these types does not need to explicitly state how the field value is interpolated between the start / current and end value. In order to use a custom property interpolator, configure your `TimelinePropertyBuilder` with the call to `interpolatedWith(PropertyInterpolator)` API. The `org.pushingpixels.trident.interpolator.PropertyInterpolator` interface is:
 
 ```java
 public interface PropertyInterpolator<T> {
@@ -95,9 +95,9 @@ public interface PropertyInterpolator<T> {
 }
 ```
 
-The `interpolate` method is used at each [timeline pulse](TimelineOverview.md) to compute the interpolated value. Note that if the `TimelinePropertyBuilder` is not configured with a custom property setter (see below), the application is responsible to make sure that the object containing the interpolated field (either the main timeline object, or the one passed to `TimelinePropertyBuilder.on()` API) has a public setter accepting the interpolated value returned by the `interpolate` implementation of this property interpolator.
+The `interpolate` method is used at each [[timeline pulse|TimelineOverview]] to compute the interpolated value. Note that if the `TimelinePropertyBuilder` is not configured with a custom property setter (see below), the application is responsible to make sure that the object containing the interpolated field (either the main timeline object, or the one passed to `TimelinePropertyBuilder.on()` API) has a public setter accepting the interpolated value returned by the `interpolate` implementation of this property interpolator.
 
-The `PropertyInterpolator.getBasePropertyClass` is not used when the application code explicitly sets a property interpolator on the timeline property builder - and it is safe to return any value (including `null`) from it. This method is used only during dynamic lookup of [custom property interpolators](CustomPropertyInterpolators.md).
+The `PropertyInterpolator.getBasePropertyClass` is not used when the application code explicitly sets a property interpolator on the timeline property builder - and it is safe to return any value (including `null`) from it. This method is used only during dynamic lookup of [[custom property interpolators|CustomPropertyInterpolators]].
 
 ### Custom property accessors
 
@@ -123,7 +123,7 @@ public static interface PropertyAccessor<T> extends PropertyGetter<T>,
 }
 ```
 
-If the timeline property builder is configured with a custom property setter / accessor, the `set()` will be called at every [timeline pulse](TimelineOverview.md) passing the object, the name of the field and the new value to set on the field. If the timeline property builder is configured with a custom property getter / accessor, the `get()` will be called when the current value of the field is needed. For example, when the builder is configured with `fromCurrent()`, the `get()` will be called to get the current field value when the timeline starts playing.
+If the timeline property builder is configured with a custom property setter / accessor, the `set()` will be called at every [[timeline pulse|TimelineOverview]] passing the object, the name of the field and the new value to set on the field. If the timeline property builder is configured with a custom property getter / accessor, the `get()` will be called when the current value of the field is needed. For example, when the builder is configured with `fromCurrent()`, the `get()` will be called to get the current field value when the timeline starts playing.
 
 The following sample shows usage of a custom property setter:
 
