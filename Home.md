@@ -5,29 +5,29 @@ The goal of this project is to provide a powerful and extensible animation libra
 ### Trident basic concepts
 
 * [[Hello world|TimelineOverview]]
-* [[Interpolating fields|www/TimelineInterpolatingFields]]
-* [[Timeline life cycle|www/TimelineLifecycle]]
-* [[Duration fraction and timeline position|www/TimelineAdditionalConfiguration]]
+* [[Interpolating fields|TimelineInterpolatingFields]]
+* [[Timeline life cycle|TimelineLifecycle]]
+* [[Duration fraction and timeline position|TimelineAdditionalConfiguration]]
 
 ### Supporting Java UI toolkits
 
-* [[Special utilities for UI toolkits|www/UIToolkitSupport]]
-* [[Simple Swing example|www/SimpleSwingExample]]
-* [[More complex Swing example|www/ParallelSwingTimelines]]
+* [[Special utilities for UI toolkits|UIToolkitSupport]]
+* [[Simple Swing example|SimpleSwingExample]]
+* [[More complex Swing example|ParallelSwingTimelines]]
 
 ### Timeline scenarios
 
-* [[Timeline scenario introduction|www/TimelineScenarioIntroduction]]
-* [[Timeline scenario Swing example|www/SimpleTimelineScenario]]
+* [[Timeline scenario introduction|TimelineScenarioIntroduction]]
+* [[Timeline scenario Swing example|SimpleTimelineScenario]]
 
 ### Key frames
 
-* [[Key frames overview|www/KeyFrameOverview]]
-* [[Key frames SWT example|www/KeyFrameExample]]
+* [[Key frames overview|KeyFrameOverview]]
+* [[Key frames SWT example|KeyFrameExample]]
 
 ### Extending the core behavior
 
-* [[Extension points|www/ExtensionPoints]]
-* [[Custom pulse source|www/CustomPulseSource]]
-* [[Custom property interpolators|www/CustomPropertyInterpolators]]
-* [[Supporting additional Java-based UI toolkits|www/CustomUIToolkitHandlers]]
+* [[Extension points|ExtensionPoints]]
+* [[Custom pulse source|CustomPulseSource]]
+* [[Custom property interpolators|CustomPropertyInterpolators]]
+* [[Supporting additional Java-based UI toolkits|CustomUIToolkitHandlers]]
