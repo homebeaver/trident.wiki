@@ -29,7 +29,7 @@ public class HelloWorld {
 
 Here, the timeline created in line 11 has the associated `HelloWorld` instance. Line 12 instructs the timeline to interpolate the `value` field of that instance from `0.0` to `1.0` over the duration of the timeline.
 
-There is an important assumption that the application code must honor. Each field added with the `addPropertyToInterpolate` **must** have the matching ##public## setter - see lines 4-7 in the example above.
+There is an important assumption that the application code must honor. Each field added with the `addPropertyToInterpolate` **must** have the matching [public](http://localhost/) setter - see lines 4-7 in the example above.
 
 A timeline can interpolate multiple fields. In the following example the timeline will change values of three fields at each timeline pulse:
 
@@ -74,7 +74,7 @@ The following APIs are available on the `TimelinePropertyBuilder` class:
 * `setWith(property setter)` specifies the method to use to set the field value.
 * `accessWith(property accessor)` specifies the method to use to access (get and set) the field value.
 
-Here is another example of using the `TimelinePropertyBuilder` to interpolate the specific field from its ##current value## to the set end value:
+Here is another example of using the `TimelinePropertyBuilder` to interpolate the specific field from its [current value](http://red.text/) to the set end value:
 
 ```java
 this.scrollTimeline = new Timeline(this);
